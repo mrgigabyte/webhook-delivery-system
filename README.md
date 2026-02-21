@@ -1,24 +1,5 @@
 # Webhook Delivery & Retry System
 
-> Enterprise-grade event notification infrastructure with guaranteed delivery, HMAC-SHA256 signing, exponential backoff, Dead Letter Queue, and multi-tenant isolation.
-
----
-
-## Table of Contents
-
-1. [Overview](#1-overview)
-2. [Architecture](#2-architecture)
-4. [Quick Start](#4-quick-start)
-5. [API Reference](#5-api-reference)
-6. [Security — Payload Signing](#6-security--payload-signing)
-7. [Retry Strategy & Backoff](#7-retry-strategy--backoff)
-8. [Dead Letter Queue (DLQ)](#8-dead-letter-queue-dlq)
-9. [Multi-Tenant Isolation](#9-multi-tenant-isolation)
-10. [Configuration](#10-configuration)
-11. [Running Tests](#11-running-tests)
-12. [Architecture Decisions](#12-architecture-decisions)
-
----
 
 ## 1. Overview
 
